@@ -19,7 +19,10 @@
   },
   "homepage": "https://github.com/KenKot/ai-agents#readme",
   "dependencies": {
+    "@langchain/core": "^1.5.6",
+    "@langchain/openai": "^1.9.0",
     "dotenv": "^18.0.10",
+    "langchain": "^1.6.13",
     "openai": "^7.77.0"
   }
 }
